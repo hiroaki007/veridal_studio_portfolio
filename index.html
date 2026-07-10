@@ -5,11 +5,16 @@
         <link rel="icon" type="image/svg+xml" href="/public/veridal_web.svg" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Veridal Studio</title>
+        <link
+        rel="stylesheet"
+        type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+        />
     </head>
     <body>
         <!-- <div id="app"></div> -->
 
-        <header class="header">
+        <header class="header" id="header">
             
             <div class="header__content">
 
@@ -17,7 +22,7 @@
                     <img src="/src/assets/veridal_web.png" alt="logo">
                 </div>
                 
-                <nav class="nav">
+                <nav class="nav" id="nav">
 
                     <ul>
                         <li><a href="#about">About</a></li>
@@ -44,8 +49,8 @@
                 <p>デザインと技術で、<br>ビジネスを前進させる。</p>
 
                 <div class="hero__button">
-                    <a href="#">View Works</a>
-                    <a href="#contact">Contact</a>
+                    <a href="#" class="btn">View Works</a>
+                    <a href="#contact" class="btn">Contact<span class="contact__icon">></span></a>
                 </div>
 
             </div>
@@ -63,30 +68,122 @@
 
                     <h2>Service</h2>
 
+                    <p>制作から運用まで対応します</p>
+
                     <ul class="service__card">
 
                         <li class="item_list">
 
-                            
+                            <div class="card_content">
+
+                                <div class="card__title">
+
+                                    <i class="ph ph-desktop"></i>
+                                    
+                                    <h3>Front - Development</h3>
+                                    
+                                </div>
+
+                                <div class="card__text">
+
+                                    <p>
+                                        HTML・CSS・JavaScriptを用いた
+                                        レスポンシブサイトの制作。<br>
+                                        
+                                        保守性を意識した設計と、
+                                        アニメーションを取り入れた
+                                        ユーザー体験を実現します。
+                                    </p>
+
+                                </div>
+                                
+                                <div class="card__btn">
+
+                                    <div class="btn">HTML</div>
+                                    <div class="btn">CSS</div>
+                                    <div class="btn">JaveScript</div>
+
+                                </div>
+
+                            </div>
                         
                         </li>
 
                         <li class="item_list">
-
                             
-                        
+                            <div class="card_content">
+                                
+                                <div class="card__title">
+                                    
+                                    <i class="ph ph-palette"></i>
+                                    
+                                    <h3>UI/Web Design</h3>
+                                    
+                                </div>
+                                
+                                <div class="card__text">
+                                    
+                                    <p>
+                                        Figmaを使用した
+                                        Webデザイン・UI設計。<br>
+
+                                        情報設計を重視し、
+                                        見やすく使いやすい
+                                        デザインをご提案します。
+                                    </p>
+                                    
+                                </div>
+                                
+                                <div class="card__btn">
+                                    
+                                    <div class="btn">Figma</div>
+                                    <div class="btn">Photoshop</div>
+                                    <div class="btn">Illustrator</div>
+                                    
+                                </div>
+
+                            </div>
+                                
                         </li>
 
                         <li class="item_list">
 
-                            
-                        
+                            <div class="card_content">
+                                
+                                <div class="card__title">
+                                    
+                                    <i class="ph ph-gear"></i>
+                                    
+                                    <h3>WordPress</h3>
+                                    
+                                </div>
+                                
+                                <div class="card__text">
+                                    
+                                    <p>
+                                        WordPressを活用した
+                                        更新しやすいサイト制作。<br>
+
+                                        オリジナルテーマ制作や
+                                        カスタマイズにも対応します。
+                                    </p>
+                                    
+                                </div>
+                                
+                                <div class="card__btn">
+                                    
+                                    <div class="btn">WordPress</div>
+                                    <div class="btn">Custom Theme</div>
+                                    <div class="btn">CMS</div>
+                                    
+                                </div>
+
+                            </div>
+
                         </li>
-
-
+                            
                     </ul>
-
-
+                        
                 </div>
 
             </section>
@@ -95,25 +192,104 @@
 
                 <div class="inner">
 
-                    <h2>Works</h2>
+                    <div class="works__title">
+
+                        <h2>Works</h2>
+                        
+                        <p>
+                        制作実績<br>
+
+                        これまで制作したWebサイト・LPをご紹介します。
+                        </p>
+
+
+                    </div>
 
                     <ul class="works__item">
 
                         <li class="item_list">
 
+                            <a href="">
+
+                                <img src="" alt="">
+
+                                <div class="title">コーポレートサイト</div>
+
+                                <p class="text">
+                                    制作会社を想定したコーポレートサイト。<br>
+                                    レスポンシブ対応を行い、視認性と保守性を意識したコーディングで制作しました。
+                                </p>
+
+                                
+                            </a>
                             
-                        
+                            <div class="tag">
+
+                                <div class="tag__title">tag</div>
+
+                                <p class="tag__list">
+                                    HTML,SCSS,JaveScript,Vite,Reaponsive
+                                </p>
+
+                            </div>
+
+                            <p class="tag__text">Coming soon</p>
+                            
                         </li>
 
                         <li class="item_list">
 
+                            <a href="">
+
+                                <img src="" alt="">
+
+                                <div class="title">ポートフォリオサイト</div>
+
+                                <p class="text">
+                                    自身のポートフォリオサイト。<br>
+                                    デザインから実装まで一貫して制作し、シンプルで見やすいUIを目指しました。
+                                </p>
+
+                                
+                            </a>
                             
-                        
+                            <div class="tag">
+
+                                <div class="tag__title">tag</div>
+
+                                <p class="tag__list">
+                                    HTML,SCSS,JaveScript,Figma
+                                </p>
+
+                            </div>
+                            
                         </li>
 
                         <li class="item_list">
 
+                            <a href="">
+
+                                <img src="" alt="">
+
+                                <div class="title">WordPressサイト</div>
+
+                                <p class="text">
+                                    WordPressを活用した更新可能なWebサイト。<br>
+                                    管理画面から記事を更新できる構成を想定しています。
+                                </p>
+
+                            </a>
                             
+                            <div class="tag">
+
+                                <div class="tag__title">tag</div>
+
+                                <p class="tag__list">
+                                    HTML,SCSS,PHP,WordPress
+                                </p>
+
+                            </div>
+                            <p class="tag__text">Coming soon</p>
                         
                         </li>
 
@@ -130,7 +306,7 @@
 
                 <div class="inner">
 
-                    <img src="/src/assets/Process.png" alt="">
+                    <img src="/src/assets/Process.png" alt="制作フロー">
                     
                 </div>
 
@@ -142,19 +318,59 @@
 
                     <h2>About</h2>
 
+                    <p>制作者について<br>
+
+                    Webサイト制作を通じて、<br>
+                    ユーザーにとって使いやすく、<br>
+                    運用しやすいWebサイトづくりを目指しています。   
+                    </p>
+
                     <div class="about__content">
 
                         <ul class="about__item">
 
                             <li class="about__list">
 
-                                <p>写真</p>
+                                <img src="/src/assets/stokpic-desk-622532_1920.jpg" alt="">
 
                             </li>
 
                             <li class="about__list">
 
-                                <p>テキスト用</p>
+                                <div class="title">Front-Developer</div>
+                                <div class="sub__title">管理者 Hiroaki</div>
+
+                                <div class="main__text">
+
+                                    <p>自己紹介</p>
+
+                                    <p>
+                                        はじめまして。
+
+                                        フロントエンドを中心に、HTML・CSS・JavaScriptを用いた
+                                        Webサイト制作を学びながら、
+                                        実際にデザインから実装まで一貫した制作に取り組んでいます。
+
+                                        保守性・可読性を意識したコーディングを心掛け、
+                                        今後はWordPressやPHP、Laravelなど
+                                        バックエンド技術も習得し、
+                                        より幅広い開発に対応できるエンジニアを目指しています。
+
+                                        常に学び続ける姿勢を大切にし、
+                                        チームで信頼されるWeb制作者として成長していきたいと考えています。
+                                    </p>
+
+                                    <div class="skill__tag">
+                                        [HTML]
+                                        [SCSS]
+                                        [JavaScript]
+                                        [Vite]
+                                        [WordPress]
+                                        [Git]
+                                        [Figma]
+                                    </div>
+                                    
+                                </div>
 
                             </li>
 
@@ -177,8 +393,13 @@
                         
                         <label for="name">お名前</label>
                         <input type="text" name="name" placeholder="お名前を入力してください。">
+                        <label for="email">メールアドレス</label>
+                        <input type="text" name="email" placeholder="メールアドレスを入力してください。">
+                        <label for="textarea">お問い合わせ内容</label>
+                        <textarea name="textarea" id="textarea" cols="30" rows="5" maxlength="1000" minlength="5"></textarea>
                         
-                        
+                        <button type="submit">送信</button>
+
                     </form>
                     
                 </div>
@@ -189,7 +410,36 @@
 
         </main>
 
-        <footer>
+        <footer id="footer" class="footer">
+
+            <div class="footer__content">
+
+                <div class="footer__sns">
+
+                    
+                    <a href="">Twitter</a><br>
+                    <a href="">Blog</a><br>
+
+                </div>
+
+                <div class="footer__nav">
+
+                    <nav class="footer__nav">
+
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#service">Service</a></li>
+                            <li><a href="#works">Works</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    
+                    </nav>
+
+                </div>
+
+            </div>
+            
+            <p>&copy; Copyright Veridal Studio </p>
 
         </footer>
 
